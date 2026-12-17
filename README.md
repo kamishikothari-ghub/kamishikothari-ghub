@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Kamishi Kothari 👋
 
-<!--
-**kamishikothari-ghub/kamishikothari-ghub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer focused on building clean, practical applications—with a strong foundation in **Java** and core software engineering.
 
-Here are some ideas to get you started:
+## Featured Project
+- **[Expense Tracker](https://github.com/kamishikothari-ghub/Expense_tracker)** (`Java`) — A personal finance and expense tracking application designed to log, categorize, and manage daily spending.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- **Languages:** Java
+- **Tools & Workflow:** Git, GitHub
+
+## Connect with Me
+- **GitHub:** [@kamishikothari-ghub](https://github.com/kamishikothari-ghub)
+- **Email:** kamishikothari@gmail.com
